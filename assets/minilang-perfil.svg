@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 392" width="1120" height="392" role="img" aria-labelledby="title description">
+  <title id="title">Gustavo Leon · Java e automação de testes</title>
+  <desc id="description">Um exemplo visual do MiniLang. A expressão 2 + 3 aparece como uma árvore, e a tabela de símbolos registra pontos como int.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0b1529"/>
+      <stop offset="1" stop-color="#151b39"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="46%" r="59%">
+      <stop stop-color="#263d73" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#263d73" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#9faeea" opacity=".19"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1118" height="390" rx="25"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h1120v392H0z"/>
+    <path fill="url(#glow)" d="M390 0h730v392H390z"/>
+    <path fill="url(#points)" d="M498 0h622v392H498z"/>
+    <path d="M49 43h42" fill="none" stroke="#8ff0cc" stroke-width="3" stroke-linecap="round"/>
+    <path d="M49 325h434" fill="none" stroke="#344361"/>
+  </g>
+  <rect x="1" y="1" width="1118" height="390" rx="25" fill="none" stroke="#4c5d84" stroke-width="2"/>
+
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif">
+    <text x="46" y="147" fill="#f5f8ff" font-size="75" font-weight="750" letter-spacing="-3.5">Gustavo</text>
+    <text x="46" y="227" fill="#f5f8ff" font-size="75" font-weight="750" letter-spacing="-3.5">Leon</text>
+    <text x="49" y="282" fill="#c7d6f4" font-size="28" font-weight="500">Java e automação de testes</text>
+    <text x="49" y="355" fill="#a5b7da" font-size="18">Ciência da Computação · UNIFOR</text>
+  </g>
+
+  <g font-family="Consolas, DejaVu Sans Mono, monospace">
+    <rect x="526" y="39" width="545" height="314" rx="21" fill="#101a31" stroke="#6476a5"/>
+    <path d="M526 90h545" stroke="#384969"/>
+    <text x="551" y="72" fill="#bfccef" font-size="21" font-weight="700">MiniLang</text>
+    <text x="1043" y="71" fill="#9cb1d9" font-size="17" text-anchor="end">demo.min</text>
+
+    <rect x="551" y="111" width="495" height="56" rx="11" fill="#192541"/>
+    <text x="570" y="147" fill="#eff5ff" font-size="26"><tspan fill="#9fbcff">int</tspan><tspan> pontos = </tspan><tspan fill="#8ff0cc">2 + 3</tspan><tspan>;</tspan></text>
+    <path d="M641 167v26m0 53v10m-40 0h80m-80 0v13m80-13v13" fill="none" stroke="#748bbf" stroke-width="2"/>
+    <circle cx="641" cy="221" r="25" fill="#202f52" stroke="#9fbcff" stroke-width="2"/>
+    <circle cx="601" cy="293" r="23" fill="#1c3045" stroke="#8ff0cc" stroke-width="2"/>
+    <circle cx="681" cy="293" r="23" fill="#1c3045" stroke="#8ff0cc" stroke-width="2"/>
+    <g fill="#f5f8ff" font-size="25" font-weight="700" text-anchor="middle">
+      <text x="641" y="230">+</text>
+      <text x="601" y="302">2</text>
+      <text x="681" y="302">3</text>
+    </g>
+
+    <path d="M730 254h31m-8-7 8 7-8 7" fill="none" stroke="#748bbf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="780" y="204" width="266" height="115" rx="12" fill="#182943" stroke="#3b5678"/>
+    <text x="801" y="234" fill="#a5b7da" font-size="16">TABELA DE SÍMBOLOS</text>
+    <text x="801" y="268" fill="#f5f8ff" font-size="23"><tspan>pontos : </tspan><tspan fill="#9fbcff">int</tspan></text>
+    <path d="m802 293 5 5 9-10" fill="none" stroke="#8ff0cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="827" y="299" fill="#8ff0cc" font-size="16">Tipo verificado</text>
+  </g>
+</svg>
